@@ -30,5 +30,3 @@ Important:
 The source was reorganized into ordered classic JavaScript files. The application
 uses shared top-level declarations from the original script, so keep the script
 order in index.html unchanged unless you also refactor dependencies.
-
-16
